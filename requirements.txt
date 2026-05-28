@@ -1,0 +1,4 @@
+flask>=3.0.0
+requests>=2.31.0
+# Optional: add flask-cors if you need cross-origin access from a separate frontend
+# flask-cors>=4.0.0
